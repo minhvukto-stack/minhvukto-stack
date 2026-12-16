@@ -14,11 +14,13 @@ A companion desktop application for organizing options positions, campaigns, tra
 
 ## How I work
 
-I use AI development tools as part of an iterative engineering workflow: plan a feature, inspect and refine generated code, troubleshoot issues, and verify behavior. I focus on making tools understandable and useful in real operating workflows.
+I design and coordinate specialized AI agents that handle complementary parts of a daily market-review workflow. One agent can assemble market-regime and breadth context, while others organize scanner findings, review position evidence, or flag stale and missing inputs. I focus on clear handoffs between agents, checking the evidence behind their outputs, and keeping human review in the decision process.
+
+I use AI development tools iteratively to plan features, inspect and refine generated code, troubleshoot issues, and maintain applications.
 
 ## Background
 
-- Python, Tkinter, VBA, and website development
+- Python, Tkinter, VBA, Microsoft Access, and website development
 - Business operations, vendor relationships, inventory, and fulfillment
 - Commercial property operations
 - U.S. Army officer leadership
