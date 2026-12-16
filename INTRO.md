@@ -20,11 +20,13 @@ I use AI development tools iteratively to plan features, inspect and refine gene
 2. Scanner Suite 
 3. Options Order Desk and Accounting
 
-### 1. Vietnamese-American Social concept/demo
-A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
-![Vietnamese-American](assets/socialHub.png)
+### Vietnamese-American Community Platform Demo
 
-[View the interactive community demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
+An interactive concept demo for a Vietnamese-American community hub, with sample screens for jobs, local businesses, housing, events, groups, marketplace listings, community help, news, and messaging.
+
+[Open the interactive demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
+
+![Vietnamese-American community platform preview](assets/SocialHub.png)
 
 ### 2. Scanner Suite 
 A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
