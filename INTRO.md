@@ -22,7 +22,7 @@ I use AI development tools iteratively to plan features, inspect and refine gene
 
 ### 1. Vietnamese-American Social concept/demo
 A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
-
+[ViewSocialHub](assets/MarketOverview_Regime.png)
 [View the interactive community demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
 
 ### 2. Scanner Suite 
