@@ -22,5 +22,3 @@ I use AI development tools as part of an iterative engineering workflow: plan a 
 - Business operations, vendor relationships, inventory, and fulfillment
 - Commercial property operations
 - U.S. Army officer leadership
-
-The application source is currently maintained in a private repository. This profile describes the projects at a high level; no trading records, account information, or proprietary application data are published here.
