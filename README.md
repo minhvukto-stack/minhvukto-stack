@@ -4,7 +4,8 @@ I build practical software tools and improve the operations behind them. My back
 
 ## Selected projects
 
-### Scanner Suite ![Scanner Suite workflow](assets/scanner-suite-workflow.png)
+### ![Scanner Suite workflow](assets/MarketOverview_Regime.png)
+
 
 A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
 
