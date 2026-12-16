@@ -43,4 +43,4 @@ A companion desktop application for organizing options positions, campaigns, tra
 
 ### Vietnamese-American Social concept/demo
 A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
-[View the Vietnamese-American community demo](assets/community-demo.html)
+[View the interactive community demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
