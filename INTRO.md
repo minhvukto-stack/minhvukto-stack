@@ -16,10 +16,16 @@ I use AI development tools iteratively to plan features, inspect and refine gene
 - U.S. Army officer leadership
 
 ## Selected projects
-1. Scanner Suite 
-2. Options Order Desk and Accounting
-3. Vietnamese-American Social concept/demo
-Scanner Suite 
+1. Vietnamese-American Social concept/demo
+2. Scanner Suite 
+3. Options Order Desk and Accounting
+
+### 1. Vietnamese-American Social concept/demo
+A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
+
+[View the interactive community demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
+
+### 2. Scanner Suite 
 A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
 
 ![Scanner Suite workflow](assets/MarketOverview_Regime.png)
@@ -36,12 +42,7 @@ GeneratedReport
 Volume Shelf Analysis
 ![Scanner Suite workflow](assets/VolumeShelfAnalysis.png)
 
-### Options Order Desk and Accounting
+### 3. Options Order Desk and Accounting
 A companion desktop application for organizing options positions, campaigns, transactions, and risk review.
 
 ![Order Desk](assets/OrderDesk_App.png)
-
-### Vietnamese-American Social concept/demo
-A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
-
-[View the interactive community demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
