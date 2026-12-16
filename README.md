@@ -4,8 +4,7 @@ I build practical software tools and improve the operations behind them. My back
 
 ## Selected projects
 
-### ![Scanner Suite workflow](assets/MarketOverview_Regime.png)
-
+### Scanner Suite
 
 A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
 
@@ -25,3 +24,15 @@ I use AI development tools iteratively to plan features, inspect and refine gene
 - Business operations, vendor relationships, inventory, and fulfillment
 - Commercial property operations
 - U.S. Army officer leadership
+
+### Dashboard 
+![Scanner Suite workflow](assets/MarketOverview_Regime.png)
+
+### Market Breadth
+![Scanner Suite workflow](assets/MarketOverview_Breadth.png)
+
+### IntradayAnalysis 
+![Scanner Suite workflow](assets/IntradayAnalysis.png)
+
+### GeneratedReport
+![Scanner Suite workflow](assets/GeneratedReport.png)
