@@ -42,5 +42,5 @@ A companion desktop application for organizing options positions, campaigns, tra
 ![Order Desk](assets/OrderDesk_App.png)
 
 ### Vietnamese-American Social concept/demo
-A  Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
-![VietSocial](assets/community-demo.html)
+A Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
+[View the Vietnamese-American community demo](assets/community-demo.html)
