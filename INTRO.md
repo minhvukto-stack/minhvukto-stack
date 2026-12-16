@@ -18,7 +18,7 @@ I use AI development tools iteratively to plan features, inspect and refine gene
 ## Selected projects
 1. Scanner Suite 
 2. Options Order Desk and Accounting
-
+3. Vietnamese-American Social concept/demo
 Scanner Suite 
 A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
 
@@ -41,3 +41,6 @@ A companion desktop application for organizing options positions, campaigns, tra
 
 ![Order Desk](assets/OrderDesk_App.png)
 
+### Vietnamese-American Social concept/demo
+A  Vietnamese-American community hub that allow users to connect via direct messaging, job posting, social media content sharing, etc.
+![VietSocial](assets/community-demo.html)
