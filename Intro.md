@@ -1,6 +1,6 @@
 # Hi, I'm Minhvu To
 
-I build practical software tools and the operations behind them with the goal of continuous improvement; e.g. workflow and operation efficiency. After more than a decade running an e-commerce business and managing commercial properties — and a stint as a U.S. Army Reserve officer — I now spend most of my time building Python applications and coordinating AI agents that help run my daily workflows.
+I build practical software tools and improve the operations behind them — my focus is continuous improvement: cleaner workflows, fewer manual steps, better information for decisions. After more than a decade running an e-commerce business and managing commercial properties, and a stint as a U.S. Army Reserve officer, I now build Python applications and coordinate AI agents that automate routine work and support the people doing it.
 
 **Currently:** seeking IT support, application support, software support, or implementation support roles (remote or hybrid in the Atlanta metro). Based in Suwanee, GA.
 
