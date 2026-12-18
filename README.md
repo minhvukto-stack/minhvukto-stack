@@ -16,7 +16,11 @@ Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles S
 
 ### Scanner Suite
 
-A Python desktop application for financial-market decision support: technical scanners, intraday charting, market-breadth analysis, supply-zone analysis, data freshness checks, and report generation in one workflow. Integrates the Charles Schwab API for live quotes, historical market data, and account positions.
+A Python desktop application for financial-market decision support: technical scanners, intraday charting, market-breadth analysis, supply-zone analysis, data freshness checks, and report generation in one workflow. Integrates the Charles Schwab API for live quotes, historical market data, and account positions. 
+[Open the interactive demo of the final report](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
+-Within the final report, user can click on individual ticker name to open up the chart showing technical detail.
+
+See below are examples of the workflow.
 
 ![Scanner Suite workflow](assets/MarketOverview_Regime.png)
 
