@@ -1,51 +1,69 @@
 # Hi, I'm Minhvu To
 
-I build practical software tools and improve the operations behind them. My background includes running an online retail business, managing commercial properties, and serving as a U.S. Army officer.
+**IT Support | Application Support | Software Support** — Suwanee, GA
 
-## How I work
+I build practical software tools and improve the operations behind them. My background includes more than a decade running an e-commerce business ($5.77M cumulative Amazon sales, 2017–2025), managing commercial strip-mall properties, and serving as a U.S. Army Reserve officer. I'm currently seeking IT support, application support, software support, or implementation support roles.
 
-I design and coordinate specialized AI agents that handle complementary parts of a daily market-review workflow. One agent can assemble market-regime and breadth context, while others organize scanner findings, review position evidence, or flag stale and missing inputs. I focus on clear handoffs between agents, checking the evidence behind their outputs, and keeping human review in the decision process.
+## AI agent orchestration
 
-I use AI development tools iteratively to plan features, inspect and refine generated code, troubleshoot issues, and maintain applications.
+I design and operate a multi-agent workflow — coordinating specialized AI agents for research, coding assistance, scheduled reporting, and daily operations — to automate routine tasks and improve productivity, with human review of outputs.
+
+In practice, that means clear handoffs between agents, verification of the evidence behind their outputs, and a human decision-maker in the loop. One example: a daily market-review workflow where separate agents assemble market-regime and breadth context, organize scanner findings, review position evidence, and flag stale or missing inputs before anything reaches me. I also use AI development tools iteratively to plan features, inspect and refine generated code, troubleshoot issues, and maintain applications.
+
+## Skills
+
+- **AI agent orchestration:** multi-agent workflow design, agent coordination and handoffs, scheduled reporting, human-in-the-loop review
+- **IT and application support:** software troubleshooting, technical problem-solving, workflow improvement, reporting
+- **Programming and development:** Python, HTML, CSS, JavaScript, Tkinter, VBA, Microsoft Access
+- **Data and integrations:** Charles Schwab API, live quotes, historical market data, account-position data
+- **Business operations:** e-commerce, vendor coordination, inventory, fulfillment, customer service, property operations
 
 ## Background
 
-- Python, Tkinter, VBA, Microsoft Access, and website development
-- Business operations, vendor relationships, inventory, and fulfillment
-- Commercial property operations
-- U.S. Army officer leadership
+- Owner-operator, Nextune LLC (e-commerce), 2011–2025
+- Landlord and property manager, commercial strip-mall properties, 2015–Present
+- Second Lieutenant, U.S. Army Reserve, 2010–2016 — supported mission readiness for a 27-soldier unit
+- B.B.A. in Accounting, Kennesaw State University, 2009
 
 ## Selected projects
-1. Vietnamese-American Social concept/demo
-2. Scanner Suite 
-3. Options Order Desk and Accounting
 
-### Vietnamese-American Community Platform Demo
+### 1. Scanner Suite
 
-An interactive concept demo for a Vietnamese-American community hub, with sample screens for jobs, local businesses, housing, events, groups, marketplace listings, community help, news, and messaging.
+A Python desktop application for financial-market decision support: technical scanners, intraday charting, market-breadth analysis, supply-zone analysis, data freshness checks, and report generation in one workflow. Integrates the Charles Schwab API for live quotes, historical market data, and account positions.
+
+![Scanner Suite workflow](assets/MarketOverview_Regime.png)
+
+Market Breadth
+
+![Scanner Suite workflow](assets/MarketOverview_Breadth.png)
+
+Intraday Analysis
+
+![Scanner Suite workflow](assets/IntradayAnalysis.png)
+
+Generated Report
+
+![Scanner Suite workflow](assets/GeneratedReport.png)
+
+Volume Shelf Analysis
+
+![Scanner Suite workflow](assets/VolumeShelfAnalysis.png)
+
+### 2. Options Order Desk and Accounting
+
+A companion desktop application for options position and campaign tracking, transaction matching, P&L summaries, risk scenarios, and order workflows. Its exports feed the human-reviewed multi-agent review workflow described above.
+
+![Order Desk](assets/OrderDesk_App.png)
+
+### 3. Vietnamese-American Community Platform Demo
+
+A multi-view HTML/CSS/JavaScript concept prototype for a Vietnamese-American community hub, with desktop and mobile layouts and sample screens for jobs, local businesses, housing, events, groups, marketplace listings, community help, news, and messaging.
 
 [Open the interactive demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
 
 ![Vietnamese-American community platform preview](assets/SocialHub.png)
 
-### 2. Scanner Suite 
-A Python desktop application for financial-market research. It brings together market scanning, intraday charting, data freshness checks, and report generation in one workflow.
+## Contact
 
-![Scanner Suite workflow](assets/MarketOverview_Regime.png)
-
-Market Breadth
-![Scanner Suite workflow](assets/MarketOverview_Breadth.png)
-
-IntradayAnalysis 
-![Scanner Suite workflow](assets/IntradayAnalysis.png)
-
-GeneratedReport
-![Scanner Suite workflow](assets/GeneratedReport.png)
-
-Volume Shelf Analysis
-![Scanner Suite workflow](assets/VolumeShelfAnalysis.png)
-
-### 3. Options Order Desk and Accounting
-A companion desktop application for organizing options positions, campaigns, transactions, and risk review.
-
-![Order Desk](assets/OrderDesk_App.png)
+- Email: minhvukto@outlook.com
+- Location: Suwanee, GA 30024
