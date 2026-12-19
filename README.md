@@ -53,6 +53,7 @@ Built with Python, HTML, and market-data APIs, the platform emphasizes actionabl
 ![Generated report view](assets/GeneratedReport.png)
 
 *Volume shelf analysis*
+
 ![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
 ---
 
