@@ -1,6 +1,6 @@
 # Hi, I'm Minhvu To
 
-I build practical software tools and improve the operations behind them — my focus is continuous improvement: cleaner workflows, fewer manual steps, better information for decisions. After more than a decade running an e-commerce business and managing commercial properties, and a stint as a U.S. Army Reserve officer, I now build Python applications and coordinate AI agents that automate routine work and support the people doing it.
+I build practical software and fix the operations behind it. My focus is continuous improvement in the plain sense: cleaner workflows, fewer manual steps, better information when it's time to decide. I came to this from the operator's side — more than a decade running an e-commerce business and managing commercial properties, plus a stint as a U.S. Army Reserve officer — so the tools I build now, Python applications and coordinated AI agents, are aimed at one thing: taking routine work off people's plates so they can do the work that needs a person.
 
 **Currently:** looking for my next role in IT, application, or software support — remote, or hybrid around Atlanta. The projects below are the best picture of how I work.
 
