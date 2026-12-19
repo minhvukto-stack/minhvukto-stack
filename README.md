@@ -12,17 +12,42 @@ The pattern I care about: clear handoffs between agents, verification of the evi
 
 ## What I build with
 
-Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles Schwab API ·LLM Agents
+Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles Schwab API · LLM Agents
 
 ## Selected projects
-
+1. Scanner Suite
+2. Market Breadth
+3. Intraday Analysis
+4. Vietnamese-American Community Platform Demo
+   
 ### Scanner Suite
 
 A Python desktop application for financial-market decision support: technical scanners, intraday charting, market-breadth analysis, supply-zone analysis, data freshness checks, and report generation in one workflow. Integrates the Charles Schwab API for live quotes, historical market data, and account positions. 
-[Open the interactive demo of the final report](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
--Within the final report, user can click on individual ticker name to open up the chart showing technical detail.
 
-See below are examples of the workflow.
+### Final Setup Report
+
+A centralized market intelligence dashboard that consolidates scanner results into an actionable, browser-based report for trading decision support.
+Key Features
+
+· Market Assessment: Review index posture, market direction, sector strength, and broader market conditions.
+
+· Breadth Assessment: Evaluate market participation across 20-, 50-, and 200-day moving averages, advancing versus declining stocks, and index/breadth divergence.
+
+· Technical Setup Discovery: Review stocks categorized by setup stage, including confirmed, developing, conflicting, and failed setups.
+
+· Watchlist Assessment: Review technical conditions across personalized watchlists, long candidates, and pattern/trend groups.
+
+· Interactive Charts: Click ticker symbols to inspect saved charts, with daily, weekly, and volume shelf views where available.
+
+· Technical Evidence: Review setup direction, supporting indicators, key price levels, and next checkpoints.
+
+· Data Freshness: Identify stale, incomplete, or unavailable data before relying on an assessment.
+
+· Source Auditing: Inspect underlying structured scanner outputs and market evidence.
+
+· Report Export: Generate portable HTML reports for reviewing market conditions outside the application
+
+[View interactive demo of the dashboard](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
 
 ![Scanner Suite workflow](assets/MarketOverview_Regime.png)
 
