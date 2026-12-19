@@ -6,7 +6,7 @@ I enjoy taking a creative approach to building practical software that helps bus
 
 ---
 
-## How I work: AI agent orchestration
+#### How I work: AI agent orchestration
 
 I design and operate a multi-agent workflow — coordinating specialized AI agents for research, coding assistance, scheduled reporting, and daily operations — to automate routine tasks and improve productivity, with human review of outputs.
 
@@ -16,14 +16,14 @@ The pattern I care about: clear handoffs between agents, verification of the evi
 
 ---
 
-## Selected projects
+#### Selected projects
 
 1. [Scanner Suite](#scanner-suite)
 2. [Final Report Dashboard](#final-report-dashboard)
 3. [Options Order Desk and Accounting](#options-order-desk-and-accounting)
 4. [Vietnamese-American Community Platform Demo](#vietnamese-american-community-platform-demo)
 
-### Scanner Suite
+#### **Scanner Suite**
 
 A Python-based market intelligence platform that combines market analysis, technical scanning, and interactive reporting to support trading decisions.
 
@@ -56,7 +56,7 @@ Built with Python, HTML, and market-data APIs, the platform emphasizes actionabl
 ![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
 ---
 
-### Final Report Dashboard
+#### **Final Report Dashboard**
 
 A centralized market intelligence dashboard that consolidates scanner results into an actionable, browser-based report for trading decision support.
 
@@ -76,7 +76,7 @@ A centralized market intelligence dashboard that consolidates scanner results in
 
 ---
 
-### Options Order Desk and Accounting
+#### **Options Order Desk and Accounting**
 
 A Python-based trading management platform for options analysis, position monitoring, campaign tracking, and risk assessment, integrated with Charles Schwab APIs.
 
@@ -100,7 +100,7 @@ Built with Python, Tkinter, SQLite, and financial APIs, the application emphasiz
 
 ---
 
-### Vietnamese-American Community Platform Demo
+#### **Vietnamese-American Community Platform Demo**
 
 A multi-view HTML/CSS/JavaScript concept prototype for a Vietnamese-American community hub, with desktop and mobile layouts and sample screens for jobs, local businesses, housing, events, groups, marketplace listings, community help, news, and messaging.
 
@@ -112,7 +112,7 @@ A multi-view HTML/CSS/JavaScript concept prototype for a Vietnamese-American com
 
 ---
 
-## Get in touch
+#### Get in touch
 
 - **Email:** minhvukto@outlook.com
 - **Location:** Suwanee, GA 30024
