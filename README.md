@@ -1,6 +1,6 @@
 # Hi, I'm Minhvu To
 
-I build practical software and fix the operations behind it. My focus is continuous improvement in the plain sense: cleaner workflows, fewer manual steps, better information when it's time to decide. I came to this from the operator's side — more than a decade running an e-commerce business and managing commercial properties, plus a stint as a U.S. Army Reserve officer — so the tools I build now, Python applications and coordinated AI agents, are aimed at one thing: taking routine work off people's plates so they can do the work that needs a person.
+I love taking a creative approach to building practical software that helps businesses run more smoothly. My focus is continuous improvement in the plain sense: cleaner workflows, fewer manual steps, better information when it's time to decide. I came to this from the operator's side — more than a decade running an e-commerce business and managing commercial properties, plus a stint as a U.S. Army Reserve officer — so the tools I build now, Python applications and coordinated AI agents, are aimed at one thing: taking routine work off people's plates so they can do the work that needs a person.
 
 **Currently:** looking for my next role in IT, application, or software support — remote, or hybrid around Atlanta. The projects below are the best picture of how I work.
 
@@ -12,7 +12,7 @@ The pattern I care about: clear handoffs between agents, verification of the evi
 
 ## What I build with
 
-Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles Schwab API
+Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles Schwab API ·LLM Agents
 
 ## Selected projects
 
