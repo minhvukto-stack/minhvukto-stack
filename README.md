@@ -22,9 +22,20 @@ Python · Tkinter · HTML/CSS/JavaScript · VBA · Microsoft Access · Charles S
    
 ### Scanner Suite
 
-A Python desktop application for financial-market decision support: technical scanners, intraday charting, market-breadth analysis, supply-zone analysis, data freshness checks, and report generation in one workflow. Integrates the Charles Schwab API for live quotes, historical market data, and account positions. 
+A Python-based market intelligence platform that combines market analysis, technical scanning, and interactive reporting to support trading decisions.
+Key Features
+- Market Regime Analysis: Assesses market direction, breadth, and sector strength.
+- Technical Scanners: Identifies breakouts, wedges, relative strength, and emerging setups.
+- Intraday Pattern Read: Evaluates price action, VWAP, and session-specific trading behavior.
+- Watchlist Intelligence: Tracks personalized stocks and highlights meaningful technical changes.
+- Interactive Charts: Visualizes price trends, support, resistance, and volume.
+- Final Setup Report: Consolidates findings into a browser-based dashboard.
+- Automation: Supports scheduled scans and recurring market assessments.
+- AI Integration: Provides structured analysis for external AI agents to review.
+Built with Python, HTML, and market-data APIs, the platform emphasizes actionable insights, data freshness, and decision support.
+![Scanner Suite workflow](assets/MarketOverview_Regime.png)
 
-### Final Setup Report
+### Final Report Dashboard
 
 A centralized market intelligence dashboard that consolidates scanner results into an actionable, browser-based report for trading decision support.
 Key Features
@@ -49,8 +60,6 @@ Key Features
 
 [View interactive demo of the dashboard](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
 
-![Scanner Suite workflow](assets/MarketOverview_Regime.png)
-
 Market Breadth
 
 ![Scanner Suite workflow](assets/MarketOverview_Breadth.png)
@@ -69,7 +78,19 @@ Volume Shelf Analysis
 
 ### Options Order Desk and Accounting
 
-A companion desktop application for options position and campaign tracking, transaction matching, P&L summaries, risk scenarios, and order workflows. Its exports feed the human-reviewed multi-agent review workflow described above.
+a Python-based trading management platform for options analysis, position monitoring, campaign tracking, and risk assessment, integrated with Charles Schwab APIs.
+
+Key Features
+- Broker Integration: Retrieves account positions, quotes, transactions, and order information.
+- Options Chain: Explore contracts by expiration, strike, Greeks, bid/ask prices, and liquidity.
+- Risk Assessment: Visualize profit/loss scenarios, break-even prices, and potential exposure.
+- Strategy Campaigns: Group related option legs and track multi-leg strategies, hedges, and realized/unrealized P/L.
+- Position Management: Automatically identify spreads, flag weak hedges, and organize related positions.
+- Realized P/L Dashboard: Review trading performance using transaction history and date filters.
+- Campaign Analytics: Audit FIFO calculations, pending P/L, and individual trade contributions.
+- AI Decision Support: Export structured campaign and position data for external AI review.
+- Weekly Lotto Scanner: Screen short-dated options using technical context, liquidity, and risk parameters.
+Built with Python, Tkinter, SQLite, and financial APIs, the application emphasizes risk visibility, operational efficiency, and auditable trading decisions.
 
 ![Order Desk](assets/OrderDesk_App.png)
 
