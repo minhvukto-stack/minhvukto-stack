@@ -73,7 +73,7 @@ A centralized market intelligence dashboard that consolidates scanner results in
 - **Source Auditing:** inspect underlying structured scanner outputs and market evidence.
 - **Report Export:** generate portable HTML reports for reviewing market conditions outside the application.
 
-[View interactive demo of the dashboard](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
+[View interactive demo of the dashboard](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html) *(Ctrl/Cmd-click to open in a new tab)*
 
 ---
 
@@ -105,7 +105,7 @@ Built with Python, Tkinter, SQLite, and financial APIs, the application emphasiz
 
 A multi-view HTML/CSS/JavaScript concept prototype for a Vietnamese-American community hub, with desktop and mobile layouts and sample screens for jobs, local businesses, housing, events, groups, marketplace listings, community help, news, and messaging.
 
-[Open the interactive demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html)
+[Open the interactive demo](https://minhvukto-stack.github.io/minhvukto-stack/assets/community-demo.html) *(Ctrl/Cmd-click to open in a new tab)*
 
 ![Vietnamese-American community platform preview](assets/SocialHub.png)
 
