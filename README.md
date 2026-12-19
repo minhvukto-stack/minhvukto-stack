@@ -43,7 +43,21 @@ Built with Python, HTML, and market-data APIs, the platform emphasizes actionabl
 ![Scanner Suite — market regime overview](assets/MarketOverview_Regime.png)
 
 *Market regime overview*
+![Market breadth view](assets/MarketOverview_Breadth.png)
 
+*Market breadth*
+
+![Intraday analysis view](assets/IntradayAnalysis.png)
+
+*Intraday analysis*
+
+![Generated report view](assets/GeneratedReport.png)
+
+*Generated report*
+
+![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
+
+*Volume shelf analysis*
 ---
 
 ### Final Report Dashboard
@@ -63,22 +77,6 @@ A centralized market intelligence dashboard that consolidates scanner results in
 - **Report Export:** generate portable HTML reports for reviewing market conditions outside the application.
 
 [View interactive demo of the dashboard](https://minhvukto-stack.github.io/minhvukto-stack/assets/report-2026-12-18.html)
-
-![Market breadth view](assets/MarketOverview_Breadth.png)
-
-*Market breadth*
-
-![Intraday analysis view](assets/IntradayAnalysis.png)
-
-*Intraday analysis*
-
-![Generated report view](assets/GeneratedReport.png)
-
-*Generated report*
-
-![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
-
-*Volume shelf analysis*
 
 ---
 
