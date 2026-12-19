@@ -2,6 +2,8 @@
 
 I build practical software tools and improve the operations behind them — my focus is continuous improvement: cleaner workflows, fewer manual steps, better information for decisions. After more than a decade running an e-commerce business and managing commercial properties, and a stint as a U.S. Army Reserve officer, I now build Python applications and coordinate AI agents that automate routine work and support the people doing it.
 
+**Currently:** looking for my next role in IT, application, or software support — remote, or hybrid around Atlanta. The projects below are the best picture of how I work.
+
 ## How I work: AI agent orchestration
 
 I design and operate a multi-agent workflow — coordinating specialized AI agents for research, coding assistance, scheduled reporting, and daily operations — to automate routine tasks and improve productivity, with human review of outputs.
