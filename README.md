@@ -40,24 +40,20 @@ A Python-based market intelligence platform that combines market analysis, techn
 
 Built with Python, HTML, and market-data APIs, the platform emphasizes actionable insights, data freshness, and decision support.
 
+*Market regime overview*
 ![Scanner Suite — market regime overview](assets/MarketOverview_Regime.png)
 
-*Market regime overview*
+*Market breadth*
 ![Market breadth view](assets/MarketOverview_Breadth.png)
 
-*Market breadth*
-
+*Intraday analysis*
 ![Intraday analysis view](assets/IntradayAnalysis.png)
 
-*Intraday analysis*
-
+*Generated report*
 ![Generated report view](assets/GeneratedReport.png)
 
-*Generated report*
-
-![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
-
 *Volume shelf analysis*
+![Volume shelf analysis view](assets/VolumeShelfAnalysis.png)
 ---
 
 ### Final Report Dashboard
